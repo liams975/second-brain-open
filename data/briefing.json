@@ -1,161 +1,161 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "19:35",
+  "date": "2026-12-17",
+  "generated_at": "15:59",
   "weather": {
-    "temperature": 27.4,
-    "feels_like": 30.5,
-    "high": 27.9,
-    "low": 26,
-    "conditions": "Drizzle",
-    "precipitation_mm": 3.1,
-    "humidity": 80,
-    "wind_kph": 19.2,
+    "temperature": 26.6,
+    "feels_like": 31.7,
+    "high": 28.3,
+    "low": 25.3,
+    "conditions": "Mainly clear",
+    "precipitation_mm": 6.6,
+    "humidity": 81,
+    "wind_kph": 2.4,
     "forecast_hourly": [
       {
-        "time": "2026-12-16T20:00",
-        "temperature": 27.2,
-        "conditions": "Drizzle",
-        "precip_chance": 45
-      },
-      {
-        "time": "2026-12-16T21:00",
-        "temperature": 27.2,
+        "time": "2026-12-17T16:00",
+        "temperature": 26.7,
         "conditions": "Mainly clear",
-        "precip_chance": 41
+        "precip_chance": 53
       },
       {
-        "time": "2026-12-16T22:00",
-        "temperature": 27.5,
-        "conditions": "Overcast",
+        "time": "2026-12-17T17:00",
+        "temperature": 27,
+        "conditions": "Clear sky",
         "precip_chance": 38
       },
       {
-        "time": "2026-12-16T23:00",
-        "temperature": 27.3,
-        "conditions": "Clear sky",
-        "precip_chance": 37
-      },
-      {
-        "time": "2026-12-17T00:00",
-        "temperature": 26.6,
-        "conditions": "Mainly clear",
-        "precip_chance": 39
-      },
-      {
-        "time": "2026-12-17T01:00",
+        "time": "2026-12-17T18:00",
         "temperature": 27.2,
-        "conditions": "Drizzle",
-        "precip_chance": 48
-      },
-      {
-        "time": "2026-12-17T02:00",
-        "temperature": 27.4,
-        "conditions": "Drizzle",
-        "precip_chance": 61
-      },
-      {
-        "time": "2026-12-17T03:00",
-        "temperature": 26.9,
-        "conditions": "Drizzle",
-        "precip_chance": 69
-      },
-      {
-        "time": "2026-12-17T04:00",
-        "temperature": 26.6,
-        "conditions": "Drizzle",
-        "precip_chance": 70
-      },
-      {
-        "time": "2026-12-17T05:00",
-        "temperature": 25.4,
-        "conditions": "Drizzle",
-        "precip_chance": 66
-      },
-      {
-        "time": "2026-12-17T06:00",
-        "temperature": 25.4,
-        "conditions": "Drizzle",
-        "precip_chance": 61
-      },
-      {
-        "time": "2026-12-17T07:00",
-        "temperature": 25.9,
         "conditions": "Clear sky",
-        "precip_chance": 54
+        "precip_chance": 25
+      },
+      {
+        "time": "2026-12-17T19:00",
+        "temperature": 27.4,
+        "conditions": "Clear sky",
+        "precip_chance": 17
+      },
+      {
+        "time": "2026-12-17T20:00",
+        "temperature": 27.5,
+        "conditions": "Clear sky",
+        "precip_chance": 11
+      },
+      {
+        "time": "2026-12-17T21:00",
+        "temperature": 27.6,
+        "conditions": "Clear sky",
+        "precip_chance": 8
+      },
+      {
+        "time": "2026-12-17T22:00",
+        "temperature": 27.7,
+        "conditions": "Mainly clear",
+        "precip_chance": 9
+      },
+      {
+        "time": "2026-12-17T23:00",
+        "temperature": 27.7,
+        "conditions": "Clear sky",
+        "precip_chance": 12
+      },
+      {
+        "time": "2026-12-18T00:00",
+        "temperature": 27.7,
+        "conditions": "Clear sky",
+        "precip_chance": 16
+      },
+      {
+        "time": "2026-12-18T01:00",
+        "temperature": 27.6,
+        "conditions": "Clear sky",
+        "precip_chance": 21
+      },
+      {
+        "time": "2026-12-18T02:00",
+        "temperature": 27.1,
+        "conditions": "Clear sky",
+        "precip_chance": 26
+      },
+      {
+        "time": "2026-12-18T03:00",
+        "temperature": 27.3,
+        "conditions": "Drizzle",
+        "precip_chance": 31
       }
     ],
     "forecast_daily": [
       {
-        "date": "2026-12-16",
-        "high": 27.9,
-        "low": 26,
-        "conditions": "Drizzle",
-        "precipitation_mm": 3.1
-      },
-      {
         "date": "2026-12-17",
-        "high": 28,
+        "high": 28.3,
         "low": 25.3,
-        "conditions": "Drizzle",
-        "precipitation_mm": 2.9
+        "conditions": "Rain showers",
+        "precipitation_mm": 6.6
       },
       {
         "date": "2026-12-18",
-        "high": 28,
-        "low": 26.5,
+        "high": 28.2,
+        "low": 26.3,
         "conditions": "Drizzle",
-        "precipitation_mm": 2.2
+        "precipitation_mm": 2
       },
       {
         "date": "2026-12-19",
-        "high": 28.7,
-        "low": 26.3,
+        "high": 28.8,
+        "low": 27.5,
         "conditions": "Drizzle",
-        "precipitation_mm": 1
+        "precipitation_mm": 0.2
       },
       {
         "date": "2026-12-20",
         "high": 28.8,
-        "low": 27.5,
+        "low": 27.6,
         "conditions": "Drizzle",
-        "precipitation_mm": 1
+        "precipitation_mm": 0.2
       },
       {
         "date": "2026-12-21",
-        "high": 28.1,
-        "low": 27.1,
-        "conditions": "Drizzle",
-        "precipitation_mm": 2.6
+        "high": 28.4,
+        "low": 25.1,
+        "conditions": "Rain showers",
+        "precipitation_mm": 10.4
       },
       {
         "date": "2026-12-22",
-        "high": 28.2,
-        "low": 26.8,
+        "high": 28.4,
+        "low": 27.3,
         "conditions": "Drizzle",
-        "precipitation_mm": 2
+        "precipitation_mm": 0.5
+      },
+      {
+        "date": "2026-12-23",
+        "high": 28.1,
+        "low": 26.9,
+        "conditions": "Drizzle",
+        "precipitation_mm": 2.7
       }
     ]
   },
   "market": {
-    "session_date": "2026-12-15",
+    "session_date": "2026-12-16",
     "indices": [
       {
         "name": "S&P 500",
-        "value": 6893.46,
-        "change_pct": -1.3,
-        "direction": "down"
+        "value": 6974.08,
+        "change_pct": 1.17,
+        "direction": "up"
       },
       {
         "name": "Nasdaq",
-        "value": 23106.43,
-        "change_pct": -0.87,
-        "direction": "down"
+        "value": 23448.5,
+        "change_pct": 1.48,
+        "direction": "up"
       },
       {
         "name": "Dow Jones",
-        "value": 47713.51,
-        "change_pct": -1.62,
-        "direction": "down"
+        "value": 47916.42,
+        "change_pct": 0.43,
+        "direction": "up"
       }
     ],
     "notable": ""
