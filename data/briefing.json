@@ -1,138 +1,138 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "15:50",
+  "date": "2026-12-27",
+  "generated_at": "16:30",
   "weather": {
-    "temperature": 26.6,
-    "feels_like": 30.1,
-    "high": 27.6,
-    "low": 24.2,
-    "conditions": "Mainly clear",
-    "precipitation_mm": 21.6,
-    "humidity": 84,
-    "wind_kph": 16.5,
+    "temperature": 26.8,
+    "feels_like": 30.2,
+    "high": 28.1,
+    "low": 25.7,
+    "conditions": "Drizzle",
+    "precipitation_mm": 9.1,
+    "humidity": 85,
+    "wind_kph": 18.8,
     "forecast_hourly": [
       {
-        "time": "2026-12-26T16:00",
-        "temperature": 26.6,
-        "conditions": "Mainly clear",
-        "precip_chance": 59
+        "time": "2026-12-27T17:00",
+        "temperature": 26.8,
+        "conditions": "Drizzle",
+        "precip_chance": 47
       },
       {
-        "time": "2026-12-26T17:00",
-        "temperature": 26.9,
-        "conditions": "Mainly clear",
-        "precip_chance": 49
-      },
-      {
-        "time": "2026-12-26T18:00",
-        "temperature": 27.3,
-        "conditions": "Mainly clear",
+        "time": "2026-12-27T18:00",
+        "temperature": 27,
+        "conditions": "Drizzle",
         "precip_chance": 45
       },
       {
-        "time": "2026-12-26T19:00",
-        "temperature": 27.4,
-        "conditions": "Drizzle",
-        "precip_chance": 52
+        "time": "2026-12-27T19:00",
+        "temperature": 26.8,
+        "conditions": "Clear sky",
+        "precip_chance": 41
       },
       {
-        "time": "2026-12-26T20:00",
-        "temperature": 26.1,
-        "conditions": "Drizzle",
-        "precip_chance": 65
+        "time": "2026-12-27T20:00",
+        "temperature": 26.8,
+        "conditions": "Clear sky",
+        "precip_chance": 36
       },
       {
-        "time": "2026-12-26T21:00",
-        "temperature": 24.5,
-        "conditions": "Rain showers",
-        "precip_chance": 75
+        "time": "2026-12-27T21:00",
+        "temperature": 27,
+        "conditions": "Mainly clear",
+        "precip_chance": 33
       },
       {
-        "time": "2026-12-26T22:00",
-        "temperature": 24.6,
-        "conditions": "Rain showers",
-        "precip_chance": 81
+        "time": "2026-12-27T22:00",
+        "temperature": 27.1,
+        "conditions": "Mainly clear",
+        "precip_chance": 34
       },
       {
-        "time": "2026-12-26T23:00",
-        "temperature": 25.4,
-        "conditions": "Rain showers",
-        "precip_chance": 84
+        "time": "2026-12-27T23:00",
+        "temperature": 27.1,
+        "conditions": "Mainly clear",
+        "precip_chance": 37
       },
       {
-        "time": "2026-12-27T00:00",
-        "temperature": 25.5,
-        "conditions": "Drizzle",
-        "precip_chance": 84
-      },
-      {
-        "time": "2026-12-27T01:00",
-        "temperature": 25.6,
-        "conditions": "Drizzle",
-        "precip_chance": 78
-      },
-      {
-        "time": "2026-12-27T02:00",
-        "temperature": 25.9,
-        "conditions": "Drizzle",
-        "precip_chance": 67
-      },
-      {
-        "time": "2026-12-27T03:00",
-        "temperature": 26.2,
+        "time": "2026-12-28T00:00",
+        "temperature": 27.1,
         "conditions": "Partly cloudy",
-        "precip_chance": 57
+        "precip_chance": 39
+      },
+      {
+        "time": "2026-12-28T01:00",
+        "temperature": 27.2,
+        "conditions": "Drizzle",
+        "precip_chance": 39
+      },
+      {
+        "time": "2026-12-28T02:00",
+        "temperature": 27.1,
+        "conditions": "Overcast",
+        "precip_chance": 39
+      },
+      {
+        "time": "2026-12-28T03:00",
+        "temperature": 27.2,
+        "conditions": "Mainly clear",
+        "precip_chance": 41
+      },
+      {
+        "time": "2026-12-28T04:00",
+        "temperature": 27.4,
+        "conditions": "Mainly clear",
+        "precip_chance": 46
       }
     ],
     "forecast_daily": [
       {
-        "date": "2026-12-26",
-        "high": 27.6,
-        "low": 24.2,
-        "conditions": "Rain showers",
-        "precipitation_mm": 21.6
-      },
-      {
         "date": "2026-12-27",
-        "high": 28.2,
-        "low": 25.5,
-        "conditions": "Drizzle",
-        "precipitation_mm": 0.8
+        "high": 28.1,
+        "low": 25.7,
+        "conditions": "Rain showers",
+        "precipitation_mm": 9.1
       },
       {
         "date": "2026-12-28",
-        "high": 28,
-        "low": 25.5,
+        "high": 28.2,
+        "low": 26.1,
         "conditions": "Rain showers",
-        "precipitation_mm": 20.9
+        "precipitation_mm": 11.8
       },
       {
         "date": "2026-12-29",
-        "high": 28.1,
+        "high": 27.7,
         "low": 25.1,
         "conditions": "Rain showers",
-        "precipitation_mm": 10.3
+        "precipitation_mm": 14.4
       },
       {
         "date": "2026-12-30",
-        "high": 28.5,
+        "high": 28.2,
         "low": 26.8,
-        "conditions": "Rain showers",
-        "precipitation_mm": 2
+        "conditions": "Drizzle",
+        "precipitation_mm": 2.2
       },
       {
         "date": "2026-12-31",
-        "high": 28.6,
-        "low": 27.3,
+        "high": 28.9,
+        "low": 26.5,
         "conditions": "Drizzle",
-        "precipitation_mm": 0.6
+        "precipitation_mm": 7.4
       },
       {
         "date": "2027-01-01",
-        "high": 28.8,
-        "low": 26,
+        "high": 28.4,
+        "low": 24.7,
+        "conditions": "Rain showers",
+        "precipitation_mm": 20.8
+      },
+      {
+        "date": "2027-01-02",
+        "high": 28.7,
+        "low": 27.2,
         "conditions": "Drizzle",
-        "precipitation_mm": 6.9
+        "precipitation_mm": 2.7
       }
     ]
   },
